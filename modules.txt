@@ -1,2 +1,3 @@
 # Shapak Hub Module Registry (Encrypted)
+pnb|PNB V2|Farm|cube|0.20,0.58,0.78|0|https://raw.githubusercontent.com/ShapakID/ShapakHub/main/pnbv2.lua
 cekmag|Cek Mag|Tools|search|0.82,0.62,0.16|0|https://raw.githubusercontent.com/ShapakID/ShapakHub/main/cekmag.lua
