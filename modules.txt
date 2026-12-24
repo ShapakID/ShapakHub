@@ -1,1 +1,2 @@
-# Shapak Hub Module Registry (Encrypted Only)
+# Shapak Hub Module Registry (Encrypted)
+cekmag|Cek Mag|Tools|search|0.82,0.62,0.16|0|https://raw.githubusercontent.com/ShapakID/ShapakHub/main/cekmag.lua
